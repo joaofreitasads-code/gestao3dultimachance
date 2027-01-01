@@ -259,7 +259,7 @@ footer{padding:34px 0 110px;text-align:center;color:#6b7ba3;font-size:13px;borde
 const LINK_CHECKOUT = 'https://appdigitalhub.com.br/c/7A4AE093';
 const PRECO = '17';          // preço desta oferta
 const PRECO_ANTES = 47;      // preço da oferta principal (para mostrar a economia)
-const LINK_RECUSA = '';      // opcional: para onde vai quem clicar em "Não, obrigado" (vazio = esconde o link)
+const LINK_RECUSA = 'https://plataforma3-d.vercel.app/metodo-oferta';      // opcional: para onde vai quem clicar em "Não, obrigado" (vazio = esconde o link)
 /* ============================== */
 document.querySelectorAll('.pv').forEach(e=>e.textContent=PRECO);
 document.getElementById('eco').textContent=Math.max(0,PRECO_ANTES-parseFloat(PRECO));
